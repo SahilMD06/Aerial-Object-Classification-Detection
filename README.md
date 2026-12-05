@@ -1,5 +1,10 @@
 # 🛰️ Aerial Object Classification & Detection — Bird vs Drone
 
+**🌐 Live demo:** https://aerial-bird-drone-ml.streamlit.app/
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://aerial-bird-drone-ml.streamlit.app/)
+
+
 A deep-learning system that tells **birds** apart from **drones** in aerial imagery:
 
 * **Classification:** a custom CNN and a transfer-learning model (MobileNetV2 / EfficientNetB0 / ResNet50) are compared, and the better one is exported automatically.
