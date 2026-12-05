@@ -29,6 +29,7 @@ Aerial_Object_Classification_Detection/
 ├── data.yaml                      # YOLOv8 dataset config (absolute path to the detection data)
 ├── requirements.txt
 ├── setup_windows.bat / run_pipeline.bat / run_app.bat
+├── deploy/                    # Streamlit Community Cloud entry point + slim CPU requirements
 ├── docs/Video_Script.md          # script for the project video
 ├── notebooks/
 │   ├── 00_Colab_Full_Pipeline.ipynb  # one-click training on a free Colab GPU
@@ -142,6 +143,15 @@ python -m src.yolo_detection --step train --weights yolov8s.pt --device 0 --epoc
 python -m src.inference path\to\image.jpg                   :: classify from the CLI
 python -m src.inference path\to\image.jpg --detect          :: detect from the CLI
 ```
+
+### Deploy online (Streamlit Community Cloud, free)
+The `deploy/` folder holds a hosting entry point with slim, CPU-only dependencies (`deploy/requirements.txt` and `deploy/packages.txt`). The app needs about 1.5 GB of RAM.
+
+1. Go to https://share.streamlit.io and sign in with GitHub.
+2. Click **Create app**, then **Deploy a public app from GitHub**.
+3. Repository: `SahilMD06/Aerial-Object-Classification-Detection` · Branch: `main` · Main file path: `deploy/streamlit_app.py`
+4. Open **Advanced settings** and set the **Python version** to **3.12**.
+5. Choose an app URL (e.g. `aerial-bird-drone`) and click **Deploy**. The first build takes about 5–10 minutes.
 
 ### Publish to GitHub
 Create an **empty** repository on github.com (no README), then:
