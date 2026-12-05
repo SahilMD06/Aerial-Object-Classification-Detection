@@ -1,0 +1,4 @@
+split,images,labels,images_without_label,labels_without_image,background_images,malformed_lines,bird_boxes,drone_boxes
+train,2728,2728,0,0,66,0,2566,1357
+valid,448,448,0,0,6,0,414,249
+test,224,224,0,0,9,0,177,96

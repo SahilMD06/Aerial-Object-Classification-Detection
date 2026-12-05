@@ -1,0 +1,35 @@
+# ------------------------------------------------------------
+# Aerial Object Classification & Detection — Bird vs Drone
+# Python 3.9 – 3.12 recommended
+# Install:  pip install -r requirements.txt
+# ------------------------------------------------------------
+
+# --- Classification (Custom CNN + Transfer Learning, Keras 3) ---
+tensorflow>=2.16
+keras>=3.0
+
+# --- Object detection (YOLOv8) — pulls in torch / torchvision ---
+ultralytics>=8.3.0
+# NVIDIA GPU? Install the CUDA build of torch BEFORE this file, e.g.:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+
+# --- Data handling & evaluation ---
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+opencv-python>=4.8
+Pillow>=10.0
+PyYAML>=6.0
+tabulate>=0.9
+python-docx>=1.1          # Word model-comparison report
+
+# --- Visualisation ---
+matplotlib>=3.7
+seaborn>=0.13
+
+# --- Notebooks ---
+jupyter>=1.0
+ipykernel>=6.25
+
+# --- Deployment ---
+streamlit>=1.46

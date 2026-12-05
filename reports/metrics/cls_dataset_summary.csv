@@ -1,0 +1,7 @@
+split,class,count,expected,matches,corrupted
+train,bird,1414,1414,True,0
+train,drone,1248,1248,True,0
+valid,bird,217,217,True,0
+valid,drone,225,225,True,0
+test,bird,121,121,True,0
+test,drone,94,94,True,0

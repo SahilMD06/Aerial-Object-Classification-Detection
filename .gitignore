@@ -1,0 +1,27 @@
+# Datasets live outside the repo (paths set in src/config.py)
+classification_dataset/
+object_detection_Dataset/
+
+# Ultralytics run folders and auto-downloaded base weights
+runs/
+/yolov8*.pt
+/yolo11*.pt
+*_detected.jpg
+
+# Trained models in models/ ARE committed (all < 100 MB).
+# Uncomment to keep them out of Git instead:
+# models/**/*.keras
+# models/**/*.pt
+
+# Python / Jupyter / IDE
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.vscode/
+.idea/
+
+# Pipeline logs
+logs/

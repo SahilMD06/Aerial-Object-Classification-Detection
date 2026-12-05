@@ -1,0 +1,21 @@
+{
+  "source_model": "tl_mobilenetv2",
+  "selected_on": "valid_f1",
+  "class_names": [
+    "bird",
+    "drone"
+  ],
+  "positive_class": "drone",
+  "output": "sigmoid probability of 'drone'",
+  "input_size": [
+    224,
+    224
+  ],
+  "input_range": [
+    0.0,
+    1.0
+  ],
+  "threshold": 0.5,
+  "test_accuracy": 0.9720930232558139,
+  "test_f1": 0.967391304347826
+}

@@ -1,0 +1,14 @@
+tl_mobilenetv2 — test set (215 images)
+
+              precision    recall  f1-score   support
+
+        bird     0.9600    0.9917    0.9756       121
+       drone     0.9889    0.9468    0.9674        94
+
+    accuracy                         0.9721       215
+   macro avg     0.9744    0.9693    0.9715       215
+weighted avg     0.9726    0.9721    0.9720       215
+
+Confusion matrix (rows = actual, cols = predicted; ['bird', 'drone']):
+[[120   1]
+ [  5  89]]

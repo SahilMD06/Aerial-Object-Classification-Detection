@@ -1,0 +1,19 @@
+{
+  "key": "custom_cnn",
+  "architecture": "custom_cnn",
+  "checkpoint": "models\\classification\\custom_cnn.keras",
+  "training_time_sec": 3093.7,
+  "epochs_run": 16,
+  "best_epoch": 10,
+  "best_train_accuracy": 0.7723516225814819,
+  "best_val_accuracy": 0.8054298758506775,
+  "best_val_loss": 0.5168436765670776,
+  "best_val_f1": 0.8114034533500671,
+  "total_params": 1242209,
+  "finetuned_backbone_layers": null,
+  "class_weight": {
+    "0": 0.9413012729844413,
+    "1": 1.0665064102564104
+  },
+  "train_images": 2662
+}

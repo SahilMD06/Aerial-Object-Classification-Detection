@@ -1,0 +1,19 @@
+{
+  "key": "tl_mobilenetv2",
+  "architecture": "mobilenetv2",
+  "checkpoint": "models\\classification\\tl_mobilenetv2.keras",
+  "training_time_sec": 495.8,
+  "epochs_run": 19,
+  "best_epoch": 13,
+  "best_train_accuracy": 0.9868519902229309,
+  "best_val_accuracy": 0.9751130938529968,
+  "best_val_loss": 0.08945628255605698,
+  "best_val_f1": 0.9755010604858398,
+  "total_params": 2422081,
+  "finetuned_backbone_layers": 19,
+  "class_weight": {
+    "0": 0.9413012729844413,
+    "1": 1.0665064102564104
+  },
+  "train_images": 2662
+}
